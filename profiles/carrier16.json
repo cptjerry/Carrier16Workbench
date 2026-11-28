@@ -1,0 +1,291 @@
+{
+  "machine": "Carrier 16",
+  "postprocessor": "ANCA1",
+  "tools": {
+    "round-2.55": {
+      "stations": [
+        "03"
+      ],
+      "shape": "ROUND",
+      "short": 2.55,
+      "long": 2.55,
+      "axes": [
+        0
+      ],
+      "description": "2.55 MM ROUND"
+    },
+    "round-3.5": {
+      "stations": [
+        "03",
+        "16"
+      ],
+      "shape": "ROUND",
+      "short": 3.5,
+      "long": 3.5,
+      "axes": [
+        0
+      ],
+      "description": "3.5 MM ROUND"
+    },
+    "round-5": {
+      "stations": [
+        "07"
+      ],
+      "shape": "ROUND",
+      "short": 5,
+      "long": 5,
+      "axes": [
+        0
+      ],
+      "description": "5 MM ROUND"
+    },
+    "round-6": {
+      "stations": [
+        "08"
+      ],
+      "shape": "ROUND",
+      "short": 6,
+      "long": 6,
+      "axes": [
+        0
+      ],
+      "description": "6 MM ROUND"
+    },
+    "round-6.5": {
+      "stations": [
+        "06"
+      ],
+      "shape": "ROUND",
+      "short": 6.5,
+      "long": 6.5,
+      "axes": [
+        0
+      ],
+      "description": "6.5 MM ROUND"
+    },
+    "round-7": {
+      "stations": [
+        "03"
+      ],
+      "shape": "ROUND",
+      "short": 7,
+      "long": 7,
+      "axes": [
+        0
+      ],
+      "description": "7 MM ROUND"
+    },
+    "round-8": {
+      "stations": [
+        "03"
+      ],
+      "shape": "ROUND",
+      "short": 8,
+      "long": 8,
+      "axes": [
+        0
+      ],
+      "description": "8 MM ROUND"
+    },
+    "round-8.5": {
+      "stations": [
+        "03"
+      ],
+      "shape": "ROUND",
+      "short": 8.5,
+      "long": 8.5,
+      "axes": [
+        0
+      ],
+      "description": "8.5 MM ROUND"
+    },
+    "round-10": {
+      "stations": [
+        "12"
+      ],
+      "shape": "ROUND",
+      "short": 10,
+      "long": 10,
+      "axes": [
+        0
+      ],
+      "description": "10 MM ROUND"
+    },
+    "round-11": {
+      "stations": [
+        "12"
+      ],
+      "shape": "ROUND",
+      "short": 11,
+      "long": 11,
+      "axes": [
+        0
+      ],
+      "description": "11 MM ROUND"
+    },
+    "round-19.5": {
+      "stations": [
+        "16"
+      ],
+      "shape": "ROUND",
+      "short": 19.5,
+      "long": 19.5,
+      "axes": [
+        0
+      ],
+      "description": "19.5 MM ROUND"
+    },
+    "round-22.5": {
+      "stations": [
+        "03",
+        "04"
+      ],
+      "shape": "ROUND",
+      "short": 22.5,
+      "long": 22.5,
+      "axes": [
+        0
+      ],
+      "description": "22.5 MM ROUND"
+    },
+    "round-30.5": {
+      "stations": [
+        "04"
+      ],
+      "shape": "ROUND",
+      "short": 30.5,
+      "long": 30.5,
+      "axes": [
+        0
+      ],
+      "description": "30.5 MM ROUND"
+    },
+    "round-32": {
+      "stations": [
+        "05"
+      ],
+      "shape": "ROUND",
+      "short": 32,
+      "long": 32,
+      "axes": [
+        0
+      ],
+      "description": "32 MM ROUND"
+    },
+    "square-22": {
+      "stations": [
+        "02"
+      ],
+      "shape": "SQUARE",
+      "short": 22,
+      "long": 22,
+      "axes": [
+        0
+      ],
+      "description": "22 MM SQUARE"
+    },
+    "square-14": {
+      "stations": [
+        "04",
+        "11"
+      ],
+      "shape": "SQUARE",
+      "short": 14,
+      "long": 14,
+      "axes": [
+        0,
+        45
+      ],
+      "description": "14 MM SQUARE"
+    },
+    "square-10": {
+      "stations": [
+        "10"
+      ],
+      "shape": "SQUARE",
+      "short": 10,
+      "long": 10,
+      "axes": [
+        0
+      ],
+      "description": "10 MM SQUARE"
+    },
+    "slot-7x15": {
+      "stations": [
+        "04"
+      ],
+      "shape": "SLOT",
+      "short": 7,
+      "long": 15,
+      "axes": [
+        0,
+        90
+      ],
+      "description": "7 X 15MM SLOT"
+    },
+    "slot-5x25": {
+      "stations": [
+        "04"
+      ],
+      "shape": "SLOT",
+      "short": 5,
+      "long": 25,
+      "axes": [
+        0,
+        90
+      ],
+      "description": "5 X 25MM SLOT"
+    },
+    "rectangle-6x76": {
+      "stations": [
+        "13"
+      ],
+      "shape": "RECTANGLE",
+      "short": 6,
+      "long": 76,
+      "axes": [
+        0,
+        90
+      ],
+      "description": "6 MM X 76 MM RECTANGLE"
+    },
+    "top-stamp": {
+      "stations": [
+        "14"
+      ],
+      "shape": "STAMP",
+      "short": 20,
+      "long": 20,
+      "axes": [
+        0
+      ],
+      "description": "X TOP STAMP"
+    },
+    "stamp": {
+      "stations": [
+        "15"
+      ],
+      "shape": "STAMP",
+      "short": 20,
+      "long": 20,
+      "axes": [
+        0
+      ],
+      "description": "X STAMP"
+    },
+    "square-22-diagonal": {
+      "stations": [
+        "11"
+      ],
+      "shape": "SQUARE",
+      "short": 22,
+      "long": 22,
+      "axes": [
+        45
+      ],
+      "base_axis": 45,
+      "description": "22 MM SQUARE AT 45 DEG"
+    }
+  },
+  "default_fittings": {}
+}

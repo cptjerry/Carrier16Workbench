@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.FCStd
+*.FCStd1
+*.FCBak
+*.LYT
+*.lyt
+*.C1M
+*.c1m
+*.DXF
+*.dxf
+*.TOL
+*.tol
+*.CFG
+*.cfg
